@@ -5,11 +5,11 @@ on: [push, workflow_dispatch]
 
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
-  RESOURCE-GROUP: rg-eshoponweb-ak1903
+  RESOURCE-GROUP: rg-eshoponweb-AK220301
   LOCATION: centralindia
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: fc722943-a4fe-489e-ba60-093dbacf4cb6
-  WEBAPP-NAME: eshoponweb-webapp-AK190301
+  WEBAPP-NAME: eshoponweb-webapp-AK220301
 
 jobs:
   #Build, test and publish .net web project in repository
